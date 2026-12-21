@@ -36,9 +36,9 @@ class Settings(BaseSettings):
             PriceRow(label="Jongeren (t/m 26 jaar)", price="€ 10,00"),
             PriceRow(label="Student Nights", price="€ 5,00"),
             PriceRow(label="CJP", price="€ 10,00"),
-            PriceRow(label="Vrienden", price="€ 9,50"),
+            PriceRow(label="Vrienden", price="€ 10,00"),
             PriceRow(label="Kinderfilm (t/m 11 jaar)", price="€ 8,00"),
-            PriceRow(label="Ooievaarspas", price="€ 6,25"),
+            PriceRow(label="Ooievaarspas", price="€ 6,50"),
             PriceRow(label="De Volharding", price="€ 9,00"),
         ],
         price_start=date(2026, 12, 1)
